@@ -2917,6 +2917,20 @@
   .sf-hidden {
     display: none !important
   }
+  .Answer.opened {
+  display: block;
+  max-height: auto;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.Answer.closed {
+  display: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
 </style>
 <meta http-equiv=content-security-policy
   content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;">
@@ -2970,7 +2984,7 @@
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3044,7 +3058,7 @@
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3163,7 +3177,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3235,7 +3249,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3355,7 +3369,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3431,7 +3445,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3508,7 +3522,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3605,7 +3619,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3672,7 +3686,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3772,7 +3786,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3855,7 +3869,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -3944,7 +3958,7 @@ obj.<span class=hljs-property>prop</span> = <span class=hljs-literal>null</span>
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4018,7 +4032,7 @@ sayHello = <span class=hljs-keyword>function</span>(<span class=hljs-params></sp
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4060,7 +4074,7 @@ sayHello = <span class=hljs-keyword>function</span>(<span class=hljs-params></sp
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4169,7 +4183,7 @@ sayHello = <span class=hljs-keyword>function</span>(<span class=hljs-params></sp
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4290,7 +4304,7 @@ myModule.<span class="hljs-title function_">privateMethod</span>();  <span class
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4445,7 +4459,7 @@ myModule.<span class="hljs-title function_">privateMethod</span>();  <span class
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4559,7 +4573,7 @@ person2.<span class="hljs-title function_">introduce</span>(); <span class=hljs-
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4690,7 +4704,7 @@ car.<span class=hljs-property>sound</span> = <span class=hljs-keyword>function</
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4810,7 +4824,7 @@ car.<span class=hljs-property>sound</span> = <span class=hljs-keyword>function</
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4886,7 +4900,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -4987,7 +5001,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5061,7 +5075,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5121,7 +5135,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5251,7 +5265,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5318,7 +5332,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5440,7 +5454,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5556,7 +5570,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5667,7 +5681,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5747,7 +5761,7 @@ car[<span class=hljs-string>"make"</span>] = <span class=hljs-string>"Toyota"</s
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5849,7 +5863,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -5951,7 +5965,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6096,7 +6110,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6197,7 +6211,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6254,7 +6268,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6345,7 +6359,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6421,7 +6435,7 @@ history.<span class="hljs-title function_">replaceState</span>({}, <span class=h
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6477,7 +6491,7 @@ listContainer.<span class="hljs-title function_">addEventListener</span>(<span c
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6568,7 +6582,7 @@ button.<span class="hljs-title function_">addEventListener</span>(<span class=hl
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6650,7 +6664,7 @@ button.<span class="hljs-title function_">addEventListener</span>(<span class=hl
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6725,7 +6739,7 @@ button.<span class="hljs-title function_">addEventListener</span>(<span class=hl
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6878,7 +6892,7 @@ button.<span class="hljs-title function_">addEventListener</span>(<span class=hl
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -6968,7 +6982,7 @@ button.<span class="hljs-title function_">addEventListener</span>(<span class=hl
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7066,7 +7080,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7178,7 +7192,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7239,7 +7253,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7338,7 +7352,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7443,7 +7457,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7554,7 +7568,7 @@ app.<span class="hljs-title function_">use</span>(<span class="hljs-title functi
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7737,7 +7751,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -7855,7 +7869,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8006,7 +8020,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8119,7 +8133,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8182,7 +8196,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8243,7 +8257,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8388,7 +8402,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8492,7 +8506,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8577,7 +8591,7 @@ user.<span class=hljs-property>lastName</span> = <span class=hljs-string>'Smith'
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8667,7 +8681,7 @@ xhr.<span class="hljs-title function_">send</span>();
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8780,7 +8794,7 @@ xhr.<span class="hljs-title function_">send</span>();
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -8928,7 +8942,7 @@ wss.<span class="hljs-title function_">on</span>(<span class=hljs-string>'connec
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9059,7 +9073,7 @@ wss.<span class="hljs-title function_">on</span>(<span class=hljs-string>'connec
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9188,7 +9202,7 @@ wss.<span class="hljs-title function_">on</span>(<span class=hljs-string>'connec
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9262,7 +9276,7 @@ wss.<span class="hljs-title function_">on</span>(<span class=hljs-string>'connec
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9374,7 +9388,7 @@ revealingModule.<span class="hljs-title function_">publicFunction</span>(); <spa
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9538,7 +9552,7 @@ notSoGlobal = <span class=hljs-number>42</span>;
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9644,7 +9658,7 @@ queue.<span class="hljs-title function_">shift</span>();  <span class=hljs-comme
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9739,7 +9753,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9850,7 +9864,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -9924,7 +9938,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10201,7 +10215,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10293,7 +10307,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10367,7 +10381,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10496,7 +10510,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10570,7 +10584,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10635,7 +10649,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10733,7 +10747,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10812,7 +10826,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10877,7 +10891,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -10965,7 +10979,7 @@ students.<span class="hljs-title function_">sort</span>(<span class=hljs-functio
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11060,7 +11074,7 @@ dynamicImport.<span class="hljs-title function_">then</span>(<span class=hljs-fu
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11117,7 +11131,7 @@ dynamicImport.<span class="hljs-title function_">then</span>(<span class=hljs-fu
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11212,7 +11226,7 @@ dynamicImport.<span class="hljs-title function_">then</span>(<span class=hljs-fu
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11291,7 +11305,7 @@ dynamicImport.<span class="hljs-title function_">then</span>(<span class=hljs-fu
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11406,7 +11420,7 @@ newParagraph.<span class=hljs-property>textContent</span> = <span class=hljs-str
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11506,7 +11520,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11606,7 +11620,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11677,7 +11691,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11771,7 +11785,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -11929,7 +11943,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12059,7 +12073,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12158,7 +12172,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12258,7 +12272,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12426,7 +12440,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12508,7 +12522,7 @@ selfRemovingElement.<span class="hljs-title function_">addEventListener</span>(<
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12600,7 +12614,7 @@ newParagraph.<span class=hljs-property>innerText</span> = <span class=hljs-strin
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12737,7 +12751,7 @@ newParagraph.<span class=hljs-property>innerText</span> = <span class=hljs-strin
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12833,7 +12847,7 @@ self.<span class="hljs-title function_">addEventListener</span>(<span class=hljs
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -12901,7 +12915,7 @@ self.<span class="hljs-title function_">addEventListener</span>(<span class=hljs
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -13016,7 +13030,7 @@ self.<span class="hljs-title function_">addEventListener</span>(<span class=hljs
                                     alt="completed icon" width=30 height=30></div>
                               </div>
                             </div>
-                            <div class="Answer opened">
+                            <div class="Answer closed">
                               <div class=AnswerLabel>
                                 <div>
                                   <div class=AnswerHeading>Answer:</div>
@@ -13102,7 +13116,32 @@ self.<span class="hljs-title function_">addEventListener</span>(<span class=hljs
           </div>
         </div>
       </div>
-     
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const articles = document.querySelectorAll('article.Question');
+
+  articles.forEach(article => {
+    article.addEventListener('click', function(event) {
+      if (event.target.tagName === 'BUTTON') {
+        return;
+      }
+
+      const answerDiv = this.querySelector('.Answer');
+
+      if (answerDiv) {
+        if (answerDiv.classList.contains('opened')) {
+          answerDiv.classList.remove('opened');
+          answerDiv.classList.add('closed');
+        } else {
+          answerDiv.classList.remove('closed');
+          answerDiv.classList.add('opened');
+        }
+      }
+    });
+  });
+});
+</script>
+
     </div>
   </div>
   <div id=teleports></div>
